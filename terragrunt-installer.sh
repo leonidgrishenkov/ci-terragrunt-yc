@@ -1,11 +1,13 @@
 #!/bin/bash
 
+# Source: https://terragrunt.gruntwork.io/docs/getting-started/install/#convenience-scripts
+
 set -euo pipefail
 
 echo "installer: Installing terragrunt"
 
 OS="linux"
-ARCH="arm64"
+ARCH="amd64"
 VERSION="v0.93.8"
 BINARY_NAME="terragrunt_${OS}_${ARCH}"
 
